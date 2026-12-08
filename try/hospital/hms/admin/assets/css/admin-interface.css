@@ -1,0 +1,452 @@
+#app {
+    background: #f3f7f8;
+    color: #253746;
+    font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+}
+
+#app .navbar {
+    background: rgba(255, 255, 255, 0.98) !important;
+    border: 0;
+    border-bottom: 1px solid #e5edef;
+    box-shadow: 0 4px 18px rgba(31, 78, 87, 0.04);
+}
+
+#app .navbar-header {
+    height: 72px;
+}
+
+#app .navbar-collapse {
+    height: 72px;
+}
+
+#app .navbar-collapse > ul {
+    height: 72px;
+}
+
+#app .navbar-collapse > li {
+    position: absolute;
+    left: 278px;
+    top: 16px;
+    list-style: none;
+    padding: 0;
+}
+
+#app .navbar-collapse > li h1 {
+    margin: 0;
+    font-size: 26px;
+    font-family: "DM Serif Display", Georgia, serif;
+    font-weight: 400;
+    color: #163c46;
+}
+
+#app .navbar-collapse > li h1 span {
+    color: #55b6b2;
+}
+
+#app .sidebar {
+    background: #163c46;
+    border: 0;
+    box-shadow: 8px 0 24px rgba(22, 60, 70, 0.08);
+}
+
+#app .sidebar .navbar-title {
+    color: #91adb4;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 30px 25px 12px;
+}
+
+#app .main-navigation-menu {
+    border: 0;
+}
+
+#app .main-navigation-menu li {
+    border: 0;
+    margin: 4px 12px;
+}
+
+#app .main-navigation-menu li a {
+    color: #dbe8ea;
+    border: 0;
+    border-radius: 10px;
+    min-height: 48px;
+}
+
+#app .main-navigation-menu li > a:hover,
+#app .main-navigation-menu li.active > a,
+#app .main-navigation-menu li.active > a:hover,
+#app .main-navigation-menu li.open > a {
+    background: #fff;
+    color: #163c46;
+}
+
+#app .main-navigation-menu li.active > a {
+    box-shadow: 0 8px 18px rgba(8, 35, 41, 0.18);
+}
+
+#app .main-navigation-menu .item-media i {
+    color: #87bfc1;
+    font-size: 16px;
+}
+
+#app .main-navigation-menu li.active .item-media i,
+#app .main-navigation-menu li > a:hover .item-media i {
+    color: #55aead;
+}
+
+#app .main-navigation-menu .title {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#app .main-navigation-menu .sub-menu {
+    background: rgba(10, 44, 52, 0.35);
+    border-radius: 10px;
+    margin: 4px 0;
+    padding: 5px 0;
+}
+
+#app .main-navigation-menu .sub-menu li {
+    margin: 0 8px;
+}
+
+#app .main-navigation-menu .sub-menu li a {
+    min-height: 38px;
+    padding-left: 44px;
+}
+
+#app .main-navigation-menu .sub-menu li a:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+}
+
+#app .current-user {
+    height: 72px;
+}
+
+#app .current-user > a {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 22px 10px 10px;
+}
+
+#app .current-user img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #dceceb;
+}
+
+#app .current-user .username {
+    color: #35515a;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#app .dropdown-menu.dropdown-dark {
+    border: 1px solid #e5edef;
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(33, 72, 82, 0.12);
+    padding: 7px;
+}
+
+#app .dropdown-menu.dropdown-dark > li > a {
+    color: #465f66;
+    border-radius: 7px;
+    padding: 9px 12px;
+}
+
+#app .app-content {
+    background: #f3f7f8;
+}
+
+#app .main-content {
+    background: #f3f7f8 !important;
+    padding-top: 72px;
+}
+
+#app .wrap-content {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 34px 40px 80px;
+}
+
+#app #page-title {
+    border: 0;
+    border-bottom: 1px solid #dde8e9;
+    border-radius: 0;
+    margin: 0 0 24px;
+    padding: 0 0 22px;
+    background: transparent;
+}
+
+#app #page-title:before,
+#app #page-title:after {
+    display: none;
+}
+
+#app #page-title .row {
+    margin: 0;
+    display: flex;
+    align-items: flex-end;
+}
+
+#app #page-title [class*="col-"] {
+    padding: 0;
+}
+
+#app #page-title .mainTitle {
+    margin: 0;
+    color: #163c46;
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+#app #page-title .breadcrumb {
+    margin: 0 0 4px auto;
+    background: transparent;
+    color: #879da2;
+    border: 0;
+}
+
+#app #page-title .breadcrumb > li + li:before,
+#app #page-title .breadcrumb a {
+    color: #879da2;
+}
+
+#app #page-title .breadcrumb .active span {
+    color: #55aead;
+    font-weight: 700;
+}
+
+#app .container-fullw {
+    background: transparent !important;
+    padding: 0;
+}
+
+#app .panel.panel-white,
+#app .panel.panel-default {
+    border: 1px solid #e5ecec;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 12px 32px rgba(43, 78, 86, 0.07);
+}
+
+#app .panel-heading {
+    border: 0;
+    border-bottom: 1px solid #edf2f2;
+    background: #fff;
+    border-radius: 16px 16px 0 0;
+    padding: 18px 22px;
+}
+
+#app .panel-heading .panel-title,
+#app .over-title {
+    color: #163c46;
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+#app .panel-body {
+    padding: 22px;
+}
+
+#app .form-group {
+    margin-bottom: 18px;
+}
+
+#app .form-group label {
+    color: #4d6970;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+#app .form-control,
+#app select.form-control,
+#app textarea.form-control {
+    height: 46px;
+    border: 1px solid #dbe6e7;
+    border-radius: 9px;
+    background: #fbfdfd;
+    color: #29474f;
+    box-shadow: none;
+    font-size: 13px;
+    transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+#app textarea.form-control {
+    height: auto;
+}
+
+#app .form-control:focus {
+    border-color: #55aead;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(85, 174, 173, 0.12);
+}
+
+#app .form-control::placeholder {
+    color: #a2afb2;
+}
+
+#app .btn-primary,
+#app .btn-o.btn-primary {
+    min-height: 42px;
+    border: 1px solid #55aead;
+    border-radius: 9px;
+    background: #55aead;
+    color: #fff;
+    padding: 10px 18px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+#app .btn-primary:hover,
+#app .btn-o.btn-primary:hover {
+    border-color: #438f8e;
+    background: #438f8e;
+}
+
+#app .table {
+    margin: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+#app .table thead tr {
+    background: #f7fafa;
+}
+
+#app .table thead th {
+    border: 0;
+    border-bottom: 1px solid #e4ecec;
+    color: #6f858a;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.45px;
+    text-transform: uppercase;
+    padding: 14px 16px;
+    white-space: nowrap;
+}
+
+#app .table tbody td {
+    border: 0;
+    border-bottom: 1px solid #edf2f2;
+    color: #4c656b;
+    font-size: 13px;
+    padding: 15px 16px;
+    vertical-align: middle;
+}
+
+#app .table tbody tr {
+    transition: background 160ms ease;
+}
+
+#app .table.table-hover tbody tr:hover {
+    background: #f9fbfb;
+}
+
+#app .table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+#app .btn-transparent {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dde8e8;
+    border-radius: 8px;
+    background: #fff;
+    color: #55aead;
+    margin: 0 2px;
+}
+
+#app .btn-transparent:hover {
+    border-color: #55aead;
+    background: #edf7f7;
+    color: #397f7e;
+}
+
+#app .btn-transparent .fa-times {
+    color: #bd6668;
+}
+
+#app footer {
+    background: #f3f7f8;
+    border: 0;
+    color: #8ba0a4;
+}
+
+#app footer .footer-inner {
+    border-top: 1px solid #e1e9ea;
+}
+
+#app #settings {
+    display: none !important;
+}
+
+#app [style*="color:red"] {
+    border-radius: 8px;
+    background: #fff5f4;
+    color: #a34d4d !important;
+    padding: 10px 12px;
+}
+
+@media (max-width: 991px) {
+    #app .wrap-content {
+        padding: 28px 24px 70px;
+    }
+
+    #app .navbar-collapse > li {
+        left: 80px;
+    }
+
+    #app #page-title .mainTitle {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 767px) {
+    #app .navbar-collapse > li {
+        display: none;
+    }
+
+    #app #page-title .row {
+        display: block;
+    }
+
+    #app #page-title .mainTitle {
+        font-size: 29px;
+    }
+
+    #app #page-title .breadcrumb {
+        display: none;
+    }
+
+    #app .wrap-content {
+        padding: 24px 16px 60px;
+    }
+
+    #app .panel-body {
+        padding: 16px;
+    }
+
+    #app .table {
+        min-width: 760px;
+    }
+
+    #app .container-fluid {
+        overflow-x: auto;
+    }
+}
