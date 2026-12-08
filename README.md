@@ -1,11 +1,11 @@
 # SMILE-CARE  (FULLSTACK PROJECT) 
 SMILE_CARE Dental Management System is a full-stack web-based application designed to streamline dental clinic operations. It enables patients to book appointments, manage their medical records, and access various dental services online .
 
-![image alt](https://github.com/Sujith-Kulal/SMILE-CARE/blob/0b7230cb40be13e972ec81779c3b36ef96819709/Screenshot%20(45).png)
+![Screenshot 1](Screenshot%20(45).png)
 
-![image alt](https://github.com/Sujith-Kulal/SMILE-CARE/blob/d2302b63d66b2db3541ab4e7e63d57e550f75eaf/Screenshot%20(47).png)
+![Screenshot 2](Screenshot%20(47).png)
 
-![image alt](https://github.com/Sujith-Kulal/SMILE-CARE/blob/d2302b63d66b2db3541ab4e7e63d57e550f75eaf/Screenshot%20(46).png)
+![Screenshot 3](Screenshot%20(46).png)
 
 
 
@@ -28,7 +28,7 @@ The project uses PHP and MySQL. Apache serves the frontend and runs the PHP back
 2. Open [phpMyAdmin](http://localhost/phpmyadmin).
 3. Create a database named `hms` if it does not already exist.
 4. Select the `hms` database, open **Import**, choose [`try/SQL File/hms.sql`](try/SQL%20File/hms.sql), and click **Go**. Import the SQL file only when setting up the database for the first time, or when you intentionally want to reinitialize it.
-5. The default local database configuration is in [`try/hospital/hms/include/config.php`](try/hospital/hms/include/config.php): host `localhost`, user `root`, blank password, database `hms`. Update these values if your MySQL setup uses different credentials.
+5. The database configuration files use `DB_HOST`, `DB_USER`, `DB_PASSWORD`, and `DB_NAME` environment variables when set. For local XAMPP, they default to host `localhost`, user `root`, blank password, and database `hms`. Set these variables in your PHP host's environment settings for deployment; do not commit database passwords.
 6. Open the frontend at [http://localhost/SMILE-CARE-main/try/hospital/main.php](http://localhost/SMILE-CARE-main/try/hospital/main.php). Do not open PHP files directly from File Explorer.
 
 ### Portals
