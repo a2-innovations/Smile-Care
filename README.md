@@ -34,7 +34,7 @@ The project uses PHP and MySQL. Apache serves the frontend and runs the PHP back
 ### Portals
 
 - **Admin:** [http://localhost/SMILE-CARE-main/try/hospital/hms/admin/index.php](http://localhost/SMILE-CARE-main/try/hospital/hms/admin/index.php)  
-  Default credentials: username `admin`, password `Test@12345`.
+  Default credentials: username `admin`, password `123456`.
 - **Patient:** [http://localhost/SMILE-CARE-main/try/hospital/hms/user-login.php](http://localhost/SMILE-CARE-main/try/hospital/hms/user-login.php)  
   Register a patient account from the login page if needed.
 - **Doctor:** [http://localhost/SMILE-CARE-main/try/hospital/hms/doctor/index.php](http://localhost/SMILE-CARE-main/try/hospital/hms/doctor/index.php)  
