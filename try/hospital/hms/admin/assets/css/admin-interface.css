@@ -43,85 +43,6 @@
     color: #55b6b2;
 }
 
-#app .sidebar {
-    background: #163c46;
-    border: 0;
-    box-shadow: 8px 0 24px rgba(22, 60, 70, 0.08);
-}
-
-#app .sidebar .navbar-title {
-    color: #91adb4;
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    padding: 30px 25px 12px;
-}
-
-#app .main-navigation-menu {
-    border: 0;
-}
-
-#app .main-navigation-menu li {
-    border: 0;
-    margin: 4px 12px;
-}
-
-#app .main-navigation-menu li a {
-    color: #dbe8ea;
-    border: 0;
-    border-radius: 10px;
-    min-height: 48px;
-}
-
-#app .main-navigation-menu li > a:hover,
-#app .main-navigation-menu li.active > a,
-#app .main-navigation-menu li.active > a:hover,
-#app .main-navigation-menu li.open > a {
-    background: #fff;
-    color: #163c46;
-}
-
-#app .main-navigation-menu li.active > a {
-    box-shadow: 0 8px 18px rgba(8, 35, 41, 0.18);
-}
-
-#app .main-navigation-menu .item-media i {
-    color: #87bfc1;
-    font-size: 16px;
-}
-
-#app .main-navigation-menu li.active .item-media i,
-#app .main-navigation-menu li > a:hover .item-media i {
-    color: #55aead;
-}
-
-#app .main-navigation-menu .title {
-    font-size: 13px;
-    font-weight: 600;
-}
-
-#app .main-navigation-menu .sub-menu {
-    background: rgba(10, 44, 52, 0.35);
-    border-radius: 10px;
-    margin: 4px 0;
-    padding: 5px 0;
-}
-
-#app .main-navigation-menu .sub-menu li {
-    margin: 0 8px;
-}
-
-#app .main-navigation-menu .sub-menu li a {
-    min-height: 38px;
-    padding-left: 44px;
-}
-
-#app .main-navigation-menu .sub-menu li a:hover {
-    background: rgba(255, 255, 255, 0.08);
-    color: #fff;
-}
-
 #app .current-user {
     height: 72px;
 }
@@ -368,7 +289,7 @@
     border: 1px solid #dde8e8;
     border-radius: 8px;
     background: #fff;
-    color: #55aead;
+    color: #397f7e;
     margin: 0 2px;
 }
 
@@ -378,8 +299,19 @@
     color: #397f7e;
 }
 
+#app .btn-transparent .fa {
+    font-family: FontAwesome !important;
+    font-style: normal;
+    font-weight: normal;
+    line-height: 1;
+}
+
+#app .btn-transparent .fa-pencil {
+    color: #397f7e;
+}
+
 #app .btn-transparent .fa-times {
-    color: #bd6668;
+    color: #bd4f54;
 }
 
 #app footer {

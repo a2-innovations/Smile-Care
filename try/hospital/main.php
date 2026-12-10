@@ -60,8 +60,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
                         <div class="nav-item dropdown">
                             <a class="nav-link login-link dropdown-toggle" href="#" aria-expanded="false">Login</a>
                             <div class="dropdown-menu dropdown-menu-end">
-                                <a class="dropdown-item" href="hms/admin">Admin</a>
-                                <a class="dropdown-item" href="hms/doctor">Doctor</a>
+                                <a class="dropdown-item" href="hms/admin/index.php">Admin</a>
+                                <a class="dropdown-item" href="hms/doctor/index.php">Doctor</a>
                                 <a class="dropdown-item" href="hms/user-login.php">Patient</a>
                             </div>
                         </div>
@@ -200,7 +200,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
                 <div class="footer-grid">
                     <div><a class="brand footer-brand" href="main.php"><span class="brand-mark">S</span><span>Smile<span>Care</span></span></a><p>Modern dental care designed around you.</p></div>
                     <div><h6>Explore</h6><a href="#about">About us</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
-                    <div><h6>Patient portal</h6><a href="hms/user-login.php">Patient login</a><a href="hms/doctor">Doctor login</a><a href="hms/admin">Admin login</a></div>
+                    <div><h6>Patient portal</h6><a href="hms/user-login.php">Patient login</a><a href="hms/doctor/index.php">Doctor login</a><a href="hms/admin/index.php">Admin login</a></div>
                     <div><h6>Follow us</h6><div class="social-links"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="LinkedIn">in</a></div></div>
                 </div>
                 <div class="footer-bottom"><span>&copy; <?php echo date('Y'); ?> SmileCare Dental</span><span>Compassion. Precision. Confidence.</span></div>

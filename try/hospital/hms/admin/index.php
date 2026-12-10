@@ -30,7 +30,8 @@ $_SESSION['errmsg']="Invalid username or password";
 	<head>
 		<title>Admin Login | SmileCare</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<base href="<?php echo htmlspecialchars(rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\') . '/', ENT_QUOTES, 'UTF-8'); ?>">
 		<meta name="apple-mobile-web-app-capable" content="yes">
 		<meta name="apple-mobile-web-app-status-bar-style" content="black">
 		<meta content="" name="description" />
@@ -52,8 +53,8 @@ $_SESSION['errmsg']="Invalid username or password";
 			<div class="main-login col-xs-10 col-xs-offset-1 col-sm-8 col-sm-offset-2 col-md-4 col-md-offset-4">
 				<div class="logo margin-top-30">
 					<a class="auth-brand" href="../../main.php"><span class="auth-brand-mark">S</span><span>SmileCare</span></a>
-					<h1>Welcome, admin</h1>
-					<p class="auth-subtitle">Sign in to manage clinic operations.</p>
+					<h1>Welcome back</h1>
+					<p class="auth-subtitle">Sign in to your administrator account.</p>
 				</div>
 
 				<div class="box-login">
@@ -80,13 +81,12 @@ $_SESSION['errmsg']="Invalid username or password";
 									Login <i class="fa fa-arrow-circle-right"></i>
 								</button>
 							</div>
-							<a class="auth-back" href="../../main.php"><span aria-hidden="true">←</span> Back to SmileCare</a>
 							
 						</fieldset>
 					</form>
 
 					<div class="copyright">
-						<span class="text-bold text-uppercase">SMILECARE</span>
+						<a class="auth-back" href="../../main.php"><span aria-hidden="true">←</span> Back to SmileCare</a>
 					</div>
 			
 				</div>
@@ -96,8 +96,8 @@ $_SESSION['errmsg']="Invalid username or password";
 		<aside class="auth-visual" aria-label="SmileCare dental care">
 			<div class="auth-visual-copy">
 				<span>CARE THAT FEELS DIFFERENT</span>
-				<h2>Every detail. Every smile. Better.</h2>
-				<p>Keep your clinic running smoothly with the SmileCare team.</p>
+				<h2>Your healthiest smile starts here.</h2>
+				<p>Personalized dental care, delivered with comfort, clarity and confidence.</p>
 			</div>
 		</aside>
 		<script src="vendor/jquery/jquery.min.js"></script>

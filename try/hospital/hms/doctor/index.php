@@ -38,6 +38,8 @@ echo "<script>window.location.href='index.php'</script>";
 <html lang="en">
 	<head>
 		<title>Doctor Login | SmileCare</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<base href="<?php echo htmlspecialchars(rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\') . '/', ENT_QUOTES, 'UTF-8'); ?>">
 		
 		<link href="http://fonts.googleapis.com/css?family=Lato:300,400,400italic,600,700|Raleway:300,400,500,600,700|Crete+Round:400italic" rel="stylesheet" type="text/css" />
 		<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
@@ -56,7 +58,7 @@ echo "<script>window.location.href='index.php'</script>";
 			<div class="main-login col-xs-10 col-xs-offset-1 col-sm-8 col-sm-offset-2 col-md-4 col-md-offset-4">
 				<div class="logo margin-top-30">
 					<a class="auth-brand" href="../../main.php"><span class="auth-brand-mark">S</span><span>SmileCare</span></a>
-					<h1>Welcome, doctor</h1>
+					<h1>Welcome back</h1>
 					<p class="auth-subtitle">Sign in to manage your schedule and patient care.</p>
 				</div>
 
@@ -104,8 +106,8 @@ echo "<script>window.location.href='index.php'</script>";
 		<aside class="auth-visual" aria-label="SmileCare dental care">
 			<div class="auth-visual-copy">
 					<span>CARE THAT FEELS DIFFERENT</span>
-					<h2>Great care begins with a great team.</h2>
-					<p>Welcome back. Your patients are counting on your expertise.</p>
+					<h2>Your healthiest smile starts here.</h2>
+					<p>Personalized dental care, delivered with comfort, clarity and confidence.</p>
 			</div>
 		</aside>
 		<script src="vendor/jquery/jquery.min.js"></script>
